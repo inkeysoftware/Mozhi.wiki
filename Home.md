@@ -2,7 +2,7 @@
 
 ## Introduction
 
-The purpose of this wiki page is to share the news pertaining to InKey Mozhi keyboard. This page also list the behavior of the mozhi keyboard layout. So that we can test if the InKey Mozhi Keyboard behaves in the way we expect it to be.
+The purpose of this wiki page is to share the news pertaining to the InKey Mozhi keyboard. This page also list the behavior of the mozhi keyboard layout. So that we can test if the InKey Mozhi Keyboard behaves in the way we expect it to be.
 
 ## News
 
